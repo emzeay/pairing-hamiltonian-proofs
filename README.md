@@ -1,7 +1,5 @@
 # Alahmadi et al.’s pairing-Hamiltonian problems
 
-[GitHub repository](https://github.com/emzeay/pairing-hamiltonian-proofs)
-
 The four questions below come from Section 8 of [Alahmadi et al., *Extending a perfect matching to a Hamiltonian cycle* (2015)](https://dmtcs.episciences.org/articles/2105/download#page=12). A graph is pairing-Hamiltonian if every pairing of its vertices can be completed to a Hamiltonian cycle by adding a disjoint perfect matching of graph edges. The prescribed pairs can be nonedges.
 
 ### Question 1 · Rings of cubes
@@ -28,3 +26,9 @@ We construct pairing-Hamiltonian graphs of girth five on $20m$ vertices for ever
 Each computer-assisted proof includes commands to replay its certificate from its own folder. The certificates are gzip-compressed text for Q1 and gzip-compressed binary data for Q4.
 
 This repository is a work in progress. The Q1 and Q4 results were developed with AI assistance and have undergone internal checks. They are awaiting independent expert review.
+
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
+
+Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
